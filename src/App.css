@@ -1,0 +1,77 @@
+/* Navbar layout */
+.top-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 12px 25px;
+  border-bottom: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Menu links */
+.menu a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: #007bff;
+}
+
+/* Search bar */
+.search-container input {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* ✅ Auth Buttons (Login, Signup, Submit grouped) */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8f8f8;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Unified button style */
+.auth-btn {
+  background: #007bff;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.auth-btn:hover {
+  background: #0056b3;
+}
+
+/* Submit message */
+.submit-message {
+  text-align: center;
+  background: #d1f7d1;
+  color: #2d7a2d;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
